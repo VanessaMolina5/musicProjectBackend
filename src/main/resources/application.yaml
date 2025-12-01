@@ -1,0 +1,18 @@
+ktor:
+    application:
+        modules:
+            - com.example.apiMusica.ApplicationKt.module
+    deployment:
+        port: 3000
+jwt:
+  domain: "https://jwt-provider-domain/"
+  audience: "jwt-audience"
+  realm: "ktor sample app"
+database:
+    driverClassName: "org.postgresql.Driver"
+    jdbcURL: "jdbc:postgresql://localhost:5432/musicProject"
+    username: "postgres"
+    password: "VanessaJM"
+    maximumPoolSize: 3
+    isAutoCommit: false
+    transactionIsolation: "TRANSACTION_REPEATABLE_READ"
